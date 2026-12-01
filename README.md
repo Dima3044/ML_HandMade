@@ -7,5 +7,4 @@
 | 2 | Гребневая регрессия | `src/linear_regression.py` | ✅ |
 | 3 | Лассо регрессия | `src/linear_regression.py` | ✅ |
 | 4 | Эластичная сеть | `src/linear_regression.py` | ✅ |
-
-
+| 5 | Логистическая регрессия | `src/logistic_regression.py` | ✅ |
